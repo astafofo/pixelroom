@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#283b54">
+  <title>Pixelroom — make yourself at home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><a href="./" class="brand">PIXELROOM<span> / A LITTLE PLACE</span></a><button id="modeButton" type="button" aria-pressed="false">☼ DAY MODE</button></header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">ROOM 08 — YOURS TO ARRANGE</p><h1>Make yourself<br><em>at home.</em></h1><p>Change the little things. Let the room follow your mood.</p></div><img src="assets/sparkle.svg" alt="" aria-hidden="true"></section>
+    <section class="room-frame" aria-label="Interactive pixel art bedroom">
+      <div class="room" id="room">
+        <div class="window"><div class="sky"><span class="cloud cloud-a"></span><span class="cloud cloud-b"></span><span class="sun-moon"></span><span class="rain" id="rain"></span></div><div class="window-sill"></div></div>
+        <div class="shelf"><span>▰</span><span>▰</span><span>▰</span></div>
+        <div class="plant" id="plant"><span class="leaf">⌁</span><span class="leaf">⌁</span><i></i></div>
+        <div class="lamp" id="lamp"><span></span><i></i><b></b></div>
+        <div class="bed" id="bed"><div class="pillow"></div><div class="blanket"></div><div class="bed-leg"></div></div>
+        <div class="rug"></div><div class="floor"></div>
+      </div>
+      <div class="room-caption"><span>THE LITTLE ROOM</span><span id="weatherLabel">CLEAR SKIES · LATE AFTERNOON</span></div>
+    </section>
+    <section class="controls">
+      <div class="control-group"><span>WEATHER</span><button data-weather="clear" class="selected" type="button">☀ Clear</button><button data-weather="cloudy" type="button">☁ Cloudy</button><button data-weather="rain" type="button">⌁ Rain</button></div>
+      <div class="control-group"><span>LIGHT</span><button id="lampButton" type="button" aria-pressed="false">Turn lamp on</button></div>
+      <div class="control-group"><span>ROOMMATE</span><button id="plantButton" type="button" aria-pressed="true">Plant: here</button></div>
+      <div class="control-group"><span>BEDSPREAD</span><select id="spread" aria-label="Choose bedspread color"><option value="sage">Sage</option><option value="plum">Plum</option><option value="blue">Blue</option><option value="ochre">Ochre</option></select></div>
+    </section>
+  </main>
+  <footer><span>YOUR ROOM SETTINGS STAY IN THIS BROWSER</span><button id="reset" type="button">Reset room</button></footer>
+</body>
+</html>
